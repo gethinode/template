@@ -6,7 +6,11 @@ const purgecss = purgeCSSPlugin({
     const els = JSON.parse(content).htmlElements
     return [...(els.tags || []), ...(els.classes || []), ...(els.ids || [])]
   },
-  dynamicAttributes: ['aria-expanded', 'data-bs-theme', 'data-bs-main-theme', 'data-bs-theme-animate', 'data-transparent', 'role'],
+  dynamicAttributes: ['aria-expanded', 'data-bs-theme', 'data-bs-main-theme', 'data-bs-theme-animate', 'data-transparent', 'role',
+    // Hugo build stats do not record attribute values used by Bootstrap forms
+    // and mod-blocks display headings. Command selectors use the greedy safelist.
+    'type', 'class'
+  ],
   fontFace: false,
   safelist: {
     // Every entry below is a class PurgeCSS cannot see in hugo_stats.json because it is
@@ -126,7 +130,8 @@ const cssnano = require('cssnano')({
   // Default preset: structural minification (rule/declaration merging) that Hugo's own
   // minify does not do. The `advanced` preset was measured to add < 0.2% over `default`,
   // so it — and the cssnano-preset-advanced dependency — was dropped.
-  preset: 'default'
+  // Preserve Bootstrap caret longhands; merging them changes CSS variable fallbacks.
+  preset: ['default', { mergeLonghand: false }]
 })
 
 module.exports = {
