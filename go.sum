@@ -28,6 +28,8 @@ github.com/gethinode/hinode/v3 v3.54.4 h1:WIy8PMHwkFjT6dUcoeTH3ABGdMZ5DTYUnQ+t7b
 github.com/gethinode/hinode/v3 v3.54.4/go.mod h1:ADcaDhPhe+x3vvyPYGoJEJOSlxjabRD84riqvDE3OFw=
 github.com/gethinode/hinode/v3 v3.55.6 h1:HOogdFj7PIm4/GFmv0fCZ+OydLe8V8sK+A+/wXZDSSg=
 github.com/gethinode/hinode/v3 v3.55.6/go.mod h1:GRgqhkkDIRuCCQBMoCGJLwEwuTit1s1IUDDrhurpv+0=
+github.com/gethinode/hinode/v3 v3.57.1 h1:uQf8a6Urri670CsrO4k6+IpKIiZy1NXyFLEz1o87vss=
+github.com/gethinode/hinode/v3 v3.57.1/go.mod h1:xB1TyCByJpyC6J3v2DWskHu6maEAXQ6rRuBkOvaE3WM=
 github.com/gethinode/mod-blocks/v2 v2.2.4 h1:3Kdbu17EfNyIcYy/6Lg/pVS3tKbcRPacenLG0KYbkZY=
 github.com/gethinode/mod-blocks/v2 v2.2.4/go.mod h1:1a4A2RrNSEoqgUjJoNPc2T+JtfPe0GvjHNrxjXauWCA=
 github.com/gethinode/mod-blocks/v2 v2.3.4 h1:ZLcKEV/PDsadGGiYz6ahszUv1TDRfH1nLDYlzS7FTGc=
@@ -48,6 +50,8 @@ github.com/gethinode/mod-blocks/v2 v2.15.2 h1:+2X2pji5JlqKWXNWwQghB1eOQZWITNoq/j
 github.com/gethinode/mod-blocks/v2 v2.15.2/go.mod h1:/XJFsSBM87ROZnfVGUFKgyjM5bfTXXQ7k8Rhx0GKuhU=
 github.com/gethinode/mod-blocks/v2 v2.17.10 h1:7GRd1MX2YFBthBcOkW6GubkIxyPOJ+3wISQoXYWOP7w=
 github.com/gethinode/mod-blocks/v2 v2.17.10/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
+github.com/gethinode/mod-blocks/v2 v2.17.11 h1:SZB9kuDJlnLB2WnioMcGSgja3hgWKbzLapzHpQeu3hk=
+github.com/gethinode/mod-blocks/v2 v2.17.11/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
 github.com/gethinode/mod-bootstrap v1.3.7 h1:rbjOg//q7dbsM+TkDQLsyk9LKv93D1RUjtcSkvV55UU=
 github.com/gethinode/mod-bootstrap v1.3.7/go.mod h1:CxrYCFzKtBMz3YWG5i/d5jHKCgvUo60NFcCmz2mxCjQ=
 github.com/gethinode/mod-bootstrap v1.5.0 h1:vpcbnNA315kClDeWviL/4yWKt1k1oaxI7Z8HxcoHnpQ=
@@ -78,6 +82,8 @@ github.com/gethinode/mod-flexsearch/v5 v5.4.2 h1:tiVWF+WiZSmm4WA2s08u9Yf41khMZPo
 github.com/gethinode/mod-flexsearch/v5 v5.4.2/go.mod h1:J/zdm5UKEXS1XKcM8knw3Pb/7LkFqY4UqmQxfTA6uf0=
 github.com/gethinode/mod-flexsearch/v5 v5.4.3 h1:DKrRkeJgYaf3gT63UoHJB9Gog8Qv0FdTddsbphrWasU=
 github.com/gethinode/mod-flexsearch/v5 v5.4.3/go.mod h1:zkPSkBmVm1yXAOCBFRb605jwLwUtI5M67pp656Ge81U=
+github.com/gethinode/mod-flexsearch/v5 v5.5.0 h1:+2mAj30y598aT8eFJrc7r2H1PMBKJmw0+ncYL/2axtY=
+github.com/gethinode/mod-flexsearch/v5 v5.5.0/go.mod h1:jRNoaa3o+5GXQJdior39om4nTsIwCzM5KMDnQnbrTcw=
 github.com/gethinode/mod-fontawesome/v6 v6.1.1 h1:k5Jy7nA+YfLZ9YqXH8hyaiw9wjAeOxNEUcnu6fynnJo=
 github.com/gethinode/mod-fontawesome/v6 v6.1.1/go.mod h1:875OBk5te+KBJmr0PdSkFcduYnsKCuHWfcaqChh9NGo=
 github.com/gethinode/mod-fontawesome/v6 v6.1.4 h1:6ppascnfF0Fy9csHLp2iVZVYhaguOOWjd5Wbjbc+bJk=
@@ -94,6 +100,8 @@ github.com/gethinode/mod-google-analytics/v2 v2.0.6 h1:BhUn4NlNkZV6eo2GCgQa+Ws8b
 github.com/gethinode/mod-google-analytics/v2 v2.0.6/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
 github.com/gethinode/mod-google-analytics/v2 v2.0.7 h1:Nd9a/YouEDWCgP202m+FARfkt6dIJtTe4QGE+qXhE2w=
 github.com/gethinode/mod-google-analytics/v2 v2.0.7/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
+github.com/gethinode/mod-google-analytics/v2 v2.0.9 h1:+uGkFZ0m4dakp4ygW/3BBU2bkkpPLxuDkKVVxxnxN/g=
+github.com/gethinode/mod-google-analytics/v2 v2.0.9/go.mod h1:y4ZlacA8FSXjmvn9P8cZshOrBB5Wc+3p0DKSehkk+8E=
 github.com/gethinode/mod-katex v1.1.7 h1:L2kNwzaerFRESS7nEZsvaMArpisc3iowBwKoaGQ1UII=
 github.com/gethinode/mod-katex v1.1.7/go.mod h1:ln7664LD/SlluqAjGf32MRSbVXBOn+nJaTx00mzugE8=
 github.com/gethinode/mod-katex v1.1.8 h1:3qrceDxpwTL1YgRIpqPG6WeTPKHof7VUbsH4sz6hg6E=
@@ -106,6 +114,8 @@ github.com/gethinode/mod-leaflet/v3 v3.1.4 h1:tyMC3gQX2Hs6/Zk/pQyRhorBr928pubw7p
 github.com/gethinode/mod-leaflet/v3 v3.1.4/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
 github.com/gethinode/mod-leaflet/v3 v3.1.5 h1:36voMz657+yWywJRAdmQBrvc9d1Qms+OOFhasbeOCNE=
 github.com/gethinode/mod-leaflet/v3 v3.1.5/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
+github.com/gethinode/mod-leaflet/v3 v3.1.6 h1:Zm0kBsuizMpdZRiyUnhZdidT73SNwjYlTSKmIpMpYmY=
+github.com/gethinode/mod-leaflet/v3 v3.1.6/go.mod h1:eiNhr24pY4+MrMCuJF2MAa+c5mPrD90UM4GZxJproic=
 github.com/gethinode/mod-lottie/v3 v3.0.4 h1:I5g+62ed9AhcXqyaWkRrjF33jweR1ZLNuvwVGTQfVSg=
 github.com/gethinode/mod-lottie/v3 v3.0.4/go.mod h1:f9uYnBJj63yZRqJD/bW126r0WjLW337UQOvcqCEviVc=
 github.com/gethinode/mod-lottie/v3 v3.0.5 h1:Wsr1B7Enbifa4CSMiN7dS1g6QLomvT8hT4N3TGLnr6s=
@@ -122,6 +132,8 @@ github.com/gethinode/mod-mermaid/v5 v5.1.4 h1:oaaCp2zZlgh+MVYU++RRvuuErs2tIG4eHu
 github.com/gethinode/mod-mermaid/v5 v5.1.4/go.mod h1:cEoOWNxGgKVQHY8b6SeyQmaygY0XzkU6gZq8VB/1giI=
 github.com/gethinode/mod-mermaid/v5 v5.1.5 h1:pPuRAR2HCex/xGs4Ukxa/pVcNznYF7lCDa4XYh1GmH8=
 github.com/gethinode/mod-mermaid/v5 v5.1.5/go.mod h1:cEoOWNxGgKVQHY8b6SeyQmaygY0XzkU6gZq8VB/1giI=
+github.com/gethinode/mod-mermaid/v5 v5.1.7 h1:pb4bo0Fue1vzI/Ni9bAm+eCqUCHo4Wp4vCjZGSvlRwo=
+github.com/gethinode/mod-mermaid/v5 v5.1.7/go.mod h1:R3+6edGPc4DZwIt9TNlHgsUTg51PXddkBDgD2HYxN7g=
 github.com/gethinode/mod-simple-datatables/v4 v4.1.0 h1:AtEtLH9RoAEIpElg0k6UkVlHmiBc4Df3NCCUfBtmktU=
 github.com/gethinode/mod-simple-datatables/v4 v4.1.0/go.mod h1:jRHoX20bUiaVg7UtKzMjfHQjd5M6WZ8hAeVqA3TKwTA=
 github.com/gethinode/mod-simple-datatables/v4 v4.1.1 h1:Bidf8FA9SxBBb163D0yteTyad/sNiVK31IdqbcF/tZs=
@@ -136,6 +148,8 @@ github.com/gethinode/mod-simple-datatables/v4 v4.5.0 h1:m1YoURkJ2Qr9teLNXsxjvJXU
 github.com/gethinode/mod-simple-datatables/v4 v4.5.0/go.mod h1:81JsU0Gr7eGrGczZ7dFnnkJG4rLS+JH+v8guUQLHYfM=
 github.com/gethinode/mod-simple-datatables/v4 v4.6.0 h1:M8rmceGZ6lb4Y0nHb7a7rHKbEGkJB1k+9R9f/a+zWxw=
 github.com/gethinode/mod-simple-datatables/v4 v4.6.0/go.mod h1:ZO3aFC9DJ4YpEJ+403bCRUzCmrPnMOSnOvkqh9WMxI4=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.2 h1:F6q5k2edOceRB7yq3nLFrnec53gtBuwz5k0Gb8ZcQNg=
+github.com/gethinode/mod-simple-datatables/v4 v4.6.2/go.mod h1:ZO3aFC9DJ4YpEJ+403bCRUzCmrPnMOSnOvkqh9WMxI4=
 github.com/gethinode/mod-utils/v6 v6.7.0 h1:DxqKUb13/6ydcntGIrUj1YD892VwarB8zGj+77CeUwM=
 github.com/gethinode/mod-utils/v6 v6.7.0/go.mod h1:E5tO9w3VKaidJpu1nI8zAKmh0bddFHOIIQnudAaXQTs=
 github.com/gethinode/mod-utils/v6 v6.8.4 h1:L8x3IcWEn2kms7WWuYwtbi/x7lIR18z+eJhUjmCek3g=
