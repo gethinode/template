@@ -30,6 +30,8 @@ github.com/gethinode/hinode/v3 v3.55.6 h1:HOogdFj7PIm4/GFmv0fCZ+OydLe8V8sK+A+/wX
 github.com/gethinode/hinode/v3 v3.55.6/go.mod h1:GRgqhkkDIRuCCQBMoCGJLwEwuTit1s1IUDDrhurpv+0=
 github.com/gethinode/hinode/v3 v3.58.3 h1:7kwWy4IsBYIweSSByxkg2OSza4ufxUAnNL8EiVqMuao=
 github.com/gethinode/hinode/v3 v3.58.3/go.mod h1:qioiBRRAYMU7qtNOtrZFsPB9jhc8VGjoJDmrIJ6Fzpk=
+github.com/gethinode/hinode/v3 v3.58.4 h1:isL0KjkmnwA3wxcLem5iF0m002w95LibKyStJg8UyfU=
+github.com/gethinode/hinode/v3 v3.58.4/go.mod h1:qioiBRRAYMU7qtNOtrZFsPB9jhc8VGjoJDmrIJ6Fzpk=
 github.com/gethinode/mod-blocks/v2 v2.2.4 h1:3Kdbu17EfNyIcYy/6Lg/pVS3tKbcRPacenLG0KYbkZY=
 github.com/gethinode/mod-blocks/v2 v2.2.4/go.mod h1:1a4A2RrNSEoqgUjJoNPc2T+JtfPe0GvjHNrxjXauWCA=
 github.com/gethinode/mod-blocks/v2 v2.3.4 h1:ZLcKEV/PDsadGGiYz6ahszUv1TDRfH1nLDYlzS7FTGc=
@@ -50,6 +52,8 @@ github.com/gethinode/mod-blocks/v2 v2.15.2 h1:+2X2pji5JlqKWXNWwQghB1eOQZWITNoq/j
 github.com/gethinode/mod-blocks/v2 v2.15.2/go.mod h1:/XJFsSBM87ROZnfVGUFKgyjM5bfTXXQ7k8Rhx0GKuhU=
 github.com/gethinode/mod-blocks/v2 v2.17.10 h1:7GRd1MX2YFBthBcOkW6GubkIxyPOJ+3wISQoXYWOP7w=
 github.com/gethinode/mod-blocks/v2 v2.17.10/go.mod h1:f3C6Hh1UtkEushyy6oBUiatyUeWTYZuBwgoRi71sq2k=
+github.com/gethinode/mod-blocks/v2 v2.17.12 h1:3J8TaAd6pytefjzQie+YvNiQb9TDT4nUHHqbyMbAq2s=
+github.com/gethinode/mod-blocks/v2 v2.17.12/go.mod h1:uy+uGZQRmsKGOJHGoTvFlxzKrYw7Y5keNwz9ed9ldkg=
 github.com/gethinode/mod-bootstrap v1.3.7 h1:rbjOg//q7dbsM+TkDQLsyk9LKv93D1RUjtcSkvV55UU=
 github.com/gethinode/mod-bootstrap v1.3.7/go.mod h1:CxrYCFzKtBMz3YWG5i/d5jHKCgvUo60NFcCmz2mxCjQ=
 github.com/gethinode/mod-bootstrap v1.5.0 h1:vpcbnNA315kClDeWviL/4yWKt1k1oaxI7Z8HxcoHnpQ=
